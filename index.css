@@ -1,7 +1,4 @@
 
-/* =================================
-   STUDENTSPACE - MAIN DESIGN
-================================= */
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
 
@@ -32,11 +29,6 @@ body {
 a {
     text-decoration: none;
 }
-
-/* =================================
-   NAVIGATION
-================================= */
-
 .header {
     background: var(--dark);
     padding: 18px 7%;
@@ -45,32 +37,27 @@ a {
     z-index: 1000;
     border-bottom: 1px solid rgba(255,255,255,0.08);
 }
-
 .navbar {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 20px;
 }
-
 .logo {
     color: white;
     font-size: 25px;
     font-weight: 800;
     white-space: nowrap;
 }
-
 .logo span {
     color: var(--cyan);
 }
-
 .nav-links {
     list-style: none;
     display: flex;
     align-items: center;
     gap: 22px;
 }
-
 .nav-links a {
     color: #d2deeb;
     font-size: 12px;
@@ -82,10 +69,6 @@ a {
 .nav-links a.active {
     color: var(--cyan);
 }
-
-/* =================================
-   HOME HERO SECTION
-================================= */
 
 .hero {
     min-height: 650px;
@@ -101,12 +84,10 @@ a {
     gap: 70px;
     overflow: hidden;
 }
-
 .hero-content {
     max-width: 620px;
     color: white;
 }
-
 .eyebrow {
     display: inline-block;
     color: var(--cyan);
@@ -118,7 +99,6 @@ a {
     letter-spacing: 2px;
     margin-bottom: 25px;
 }
-
 .hero h1 {
     font-size: clamp(38px, 5vw, 58px);
     line-height: 1.25;
@@ -193,11 +173,6 @@ a {
     color: var(--muted);
     font-size: 11px;
 }
-
-/* =================================
-   PROFILE CARD
-================================= */
-
 .hero-visual {
     position: relative;
     display: flex;
@@ -284,11 +259,6 @@ a {
     border-radius: 8px;
     font-size: 12px;
 }
-
-/* =================================
-   INTRODUCTION SECTION
-================================= */
-
 .intro-section {
     padding: 90px 9%;
 }
@@ -297,7 +267,6 @@ a {
     text-align: center;
     margin-bottom: 50px;
 }
-
 .section-heading > span,
 .quote-content > span {
     color: var(--blue);
@@ -319,10 +288,6 @@ a {
     color: #73869b;
     font-size: 13px;
 }
-
-/* =================================
-   FEATURE CARDS
-================================= */
 
 .intro-grid {
     display: grid;
@@ -379,11 +344,6 @@ a {
     font-size: 12px;
     font-weight: 700;
 }
-
-/* =================================
-   QUOTE SECTION
-================================= */
-
 .quote-section {
     padding: 80px 10%;
     background: linear-gradient(120deg, #0a1b31, #104b6a);
@@ -405,11 +365,6 @@ a {
     color: #b6c6d8;
     font-size: 13px;
 }
-
-/* =================================
-   FOOTER
-================================= */
-
 .footer {
     padding: 40px 15px;
     background: #06101f;
@@ -427,11 +382,6 @@ a {
     margin-top: 20px;
     font-size: 11px;
 }
-
-/* =================================
-   INNER PAGE COMMON STYLES
-================================= */
-
 .page-hero {
     padding: 75px 10%;
     background: linear-gradient(120deg, #081426, #124c6b);
@@ -483,11 +433,6 @@ a {
     grid-template-columns: repeat(2, 1fr);
     gap: 22px;
 }
-
-/* =================================
-   SKILL / PROJECT CARDS
-================================= */
-
 .inner-card {
     background: linear-gradient(120deg, #081426, #124c6b);
     color:white;
@@ -515,11 +460,6 @@ a {
     color: #718398;
     font-size: 13px;
 }
-
-/* =================================
-   CONTACT / LINKS
-================================= */
-
 .contact-link {
     display: inline-block;
     padding: 12px 18px;
@@ -530,11 +470,6 @@ a {
     font-size: 13px;
     font-weight: 600;
 }
-
-/* =================================
-   RESPONSIVE DESIGN
-================================= */
-
 @media(max-width: 1050px) {
 
     .navbar {
